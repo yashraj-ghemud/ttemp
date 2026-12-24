@@ -11,3 +11,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 - Bronze (x2): 16 merged pull requests.
 - Silver (x3): 128 merged pull requests.
 - Gold (x4): 1024 merged pull requests.
+
+## Pair Extraordinaire
+- Co-author a commit on a merged pull request using `Co-authored-by:`.
+- Tiers: Default (1), Bronze (10), Silver (24), Gold (48).
