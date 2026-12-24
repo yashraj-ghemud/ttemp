@@ -24,3 +24,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 - Answer questions in public repository Q&A Discussions.
 - Answers must be accepted by another user (self-answers do not count).
 - Tiers: Default (2), Bronze (8), Silver (16), Gold (32).
+
+## Starstruck
+- Own a public repository that reaches the required star count.
+- Tiers: Default (16), Bronze (128), Silver (512), Gold (4096).
