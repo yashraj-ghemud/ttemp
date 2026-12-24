@@ -36,3 +36,8 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 ## Retired Achievements
 - Arctic Code Vault Contributor (2020 GitHub Archive Program).
 - Mars 2020 Contributor (NASA Ingenuity Helicopter mission repos).
+
+## Experimental / Unreleased
+- Heart On Your Sleeve
+- Open Sourcerer
+- Finishing Touch
