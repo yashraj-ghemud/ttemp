@@ -19,3 +19,8 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 ## YOLO
 - Invite a collaborator to a public repository.
 - Open a pull request, request their review, and merge without waiting for approval.
+
+## Galaxy Brain
+- Answer questions in public repository Q&A Discussions.
+- Answers must be accepted by another user (self-answers do not count).
+- Tiers: Default (2), Bronze (8), Silver (16), Gold (32).
