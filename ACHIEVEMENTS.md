@@ -32,3 +32,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 ## Public Sponsor
 - Sponsor open-source developers or projects via GitHub Sponsors.
 - Single tier badge.
+
+## Retired Achievements
+- Arctic Code Vault Contributor (2020 GitHub Archive Program).
+- Mars 2020 Contributor (NASA Ingenuity Helicopter mission repos).
