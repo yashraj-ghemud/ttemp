@@ -15,3 +15,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 ## Pair Extraordinaire
 - Co-author a commit on a merged pull request using `Co-authored-by:`.
 - Tiers: Default (1), Bronze (10), Silver (24), Gold (48).
+
+## YOLO
+- Invite a collaborator to a public repository.
+- Open a pull request, request their review, and merge without waiting for approval.
