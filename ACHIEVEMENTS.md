@@ -41,3 +41,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 - Heart On Your Sleeve
 - Open Sourcerer
 - Finishing Touch
+
+## Profile Highlights
+- Separate from Achievements and shown under the profile bio.
+- Examples: GitHub Pro (free via Student Developer Pack), Developer Program Member.
