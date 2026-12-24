@@ -45,3 +45,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 ## Profile Highlights
 - Separate from Achievements and shown under the profile bio.
 - Examples: GitHub Pro (free via Student Developer Pack), Developer Program Member.
+
+## Retention Rule
+- Deleting the repository where a badge was earned can remove the badge after re-indexing.
+- Archive repositories instead of deleting them to keep badges intact.
