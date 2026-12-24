@@ -28,3 +28,7 @@ Concise reference notes for active, retired, and experimental GitHub profile bad
 ## Starstruck
 - Own a public repository that reaches the required star count.
 - Tiers: Default (16), Bronze (128), Silver (512), Gold (4096).
+
+## Public Sponsor
+- Sponsor open-source developers or projects via GitHub Sponsors.
+- Single tier badge.
